@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-17T21:46:34.920577Z",
+  "_captured_run_id": "r_019ed78c3bc4734292f36a5df6cb8489",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Output dataset inptflat has 10 observations and 6 variables.",
+    "NOTE: Output dataset emergflat has 10 observations and 6 variables.",
+    "NOTE: Wrote final (10 rows, 9 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

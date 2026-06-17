@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_proc_means_flatten",
+  "source_file": "Quiz 6 proc means.sas",
+  "source_blob_sha": "d50d4c0504cd60c372f27d43b3f45c74c303af17",
+  "source_commit": "69d610037f19909d28fee983fa043266cc722a51",
+  "tier": "mock_data",
+  "notes": "PROC MEANS/FREQ flatten approach (Q1,Q2,Q4). External course library epi.nencounter replaced by 15-row sample WORK.encounter (10 patients, INPT/EMERG/OUTP visits, all 2003). Analysis logic unchanged; only libname reads swapped to local sample and OUT= name disambiguated."
+}

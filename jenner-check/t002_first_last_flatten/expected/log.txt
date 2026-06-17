@@ -1,0 +1,49 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Option FORMCHAR changed to |----|+|---+=|-/\<>*.
+NOTE: DATA encounter
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote encounter (15 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA encounter2013
+
+
+NOTE: Read 15 rows from encounter.
+NOTE: Wrote encounter2013 (15 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=encounter2013
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 15 rows from encounter2013.
+NOTE: Wrote encounter2013 (15 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=encounter2013
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 15 rows from encounter2013.
+NOTE: Wrote encounter_s (15 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA encflat
+
+
+NOTE: Read 15 rows from encounter_s.
+NOTE: Wrote encflat (10 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_inpt.spec.json
+NOTE: ODS plot written: freq_emerg.spec.json
+NOTE: ODS plot written: freq_counte.spec.json
+NOTE: ODS plot written: freq_counti.spec.json
+NOTE: ODS plot written: freq_countotal.spec.json
+NOTE: PROC FREQ statement used.

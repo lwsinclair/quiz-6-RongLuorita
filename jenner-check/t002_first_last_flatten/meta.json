@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_first_last_flatten",
+  "source_file": "Quiz 6 proc means.sas",
+  "source_blob_sha": "d50d4c0504cd60c372f27d43b3f45c74c303af17",
+  "source_commit": "69d610037f19909d28fee983fa043266cc722a51",
+  "tier": "mock_data",
+  "notes": "Author's alternative flatten approach using first./last. BY-group processing with RETAIN. External course library replaced by same 15-row sample WORK.encounter. BY-group/retain logic unchanged; only libname reads swapped and OUT= name disambiguated."
+}
